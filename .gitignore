@@ -1,0 +1,15 @@
+# Environnements virtuels
+venv/
+env/
+.env
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
